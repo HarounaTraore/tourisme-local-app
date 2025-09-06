@@ -1,0 +1,14 @@
+{
+  "app_title": "Tourisme Local",
+  "search": "Rechercher un site...",
+  "free": "Gratuit",
+  "remove_favorite": "Retirer des favoris",
+  "add_favorite": "Ajouter aux favoris",
+  "hours": "Horaires",
+  "events": "Événements",
+  "no_events": "Aucun événement pour le moment.",
+  "settings": "Paramètres",
+  "dark_mode": "Mode sombre",
+  "language": "Langue",
+  "about": "Application de démonstration (offline-first). Activez la synchronisation Firebase plus tard."
+}

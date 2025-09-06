@@ -1,0 +1,35 @@
+[
+  {
+    "id": "ksar_nouakchott",
+    "name": "Ancien Ksar de Nouakchott",
+    "description": "Quartier historique avec ruelles, marchés et artisanat local.",
+    "imageUrl": "assets/images/stade.jpeg",
+    "lat": 18.0735,
+    "lng": -15.9582,
+    "category": "culture",
+    "openingHours": "08:00 - 18:00",
+    "price": ""
+  },
+  {
+    "id": "port_peche",
+    "name": "Port de Pêche",
+    "description": "Arrivée des pirogues colorées au coucher du soleil.",
+    "imageUrl": "assets/images/stade.jpeg",
+    "lat": 18.0633,
+    "lng": -16.0356,
+    "category": "nature",
+    "openingHours": "06:00 - 19:00",
+    "price": ""
+  },
+  {
+    "id": "parc_banc_d_arguin",
+    "name": "Parc National du Banc d’Arguin",
+    "description": "Site UNESCO, dunes et lagunes, paradis des oiseaux migrateurs.",
+    "imageUrl": "assets/images/stade.jpeg",
+    "lat": 20.236,
+    "lng": -16.145,
+    "category": "nature",
+    "openingHours": "08:00 - 17:00",
+    "price": "Tarif variable"
+  }
+]

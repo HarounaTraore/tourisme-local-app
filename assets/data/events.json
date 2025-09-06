@@ -1,0 +1,16 @@
+[
+  {
+    "id": "festival_culturel_1",
+    "title": "Festival Culturel de Nouakchott",
+    "date": "2025-11-20",
+    "location": "Nouakchott",
+    "description": "Musique, danse, gastronomie."
+  },
+  {
+    "id": "marche_artisanal",
+    "title": "Marché Artisanal",
+    "date": "2025-09-15",
+    "location": "Ksar",
+    "description": "Artisanat local, produits traditionnels."
+  }
+]
